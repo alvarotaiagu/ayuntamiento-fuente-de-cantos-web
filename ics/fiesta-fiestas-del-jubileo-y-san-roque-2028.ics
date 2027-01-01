@@ -4,14 +4,14 @@ PRODID:-//Ayuntamiento de Fuente de Cantos//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-del-jubileo-y-san-roque-2026@fuente-de-cantos.agenda
-DTSTAMP:20261231T131812Z
-DTSTART;VALUE=DATE:20260814
-DTEND;VALUE=DATE:20260815
+UID:fiesta-fiestas-del-jubileo-y-san-roque-2028@fuente-de-cantos.agenda
+DTSTAMP:20270101T134935Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280815
 SUMMARY:Fiestas del Jubileo y San Roque
 LOCATION:Del 14 al 18 de agosto\; San Roque\, el patrón\, el 16\, Fuente d
  e Cantos
 URL:https://alvarotaiagu.github.io/ayuntamiento-fuente-de-cantos-web/agenda
- .html#evento-fiesta-fiestas-del-jubileo-y-san-roque-2026
+ .html#evento-fiesta-fiestas-del-jubileo-y-san-roque-2028
 END:VEVENT
 END:VCALENDAR
